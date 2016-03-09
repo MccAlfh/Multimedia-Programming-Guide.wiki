@@ -21,6 +21,6 @@
 ### 本文档的组织
 本文件包含以下章节：
 
-* 使用音频演示了如何使用该系统的音频技术来播放和录制音频。
+* [音频的使用](https://github.com/MccAlfh/Multimedia-Programming-Guide/wiki/%E9%9F%B3%E9%A2%91%E4%BD%BF%E7%94%A8(Using-Audio))演示了如何使用该系统的音频技术来播放和录制音频。
 
-* 使用视频演示了如何使用该系统的视频技术来播放和捕捉视频。
+* [视频的使用](https://github.com/MccAlfh/Multimedia-Programming-Guide/wiki/%E8%A7%86%E9%A2%91%E4%BD%BF%E7%94%A8(Using-Video))演示了如何使用该系统的视频技术来播放和捕捉视频。
